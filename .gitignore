@@ -1,0 +1,15 @@
+node_modules
+*.tsbuildinfo
+# *.json
+.qodo
+.env
+
+token_counter
+token_counter.*
+
+# Next.js build outputs
+.next
+out
+dist
+
+.claude
